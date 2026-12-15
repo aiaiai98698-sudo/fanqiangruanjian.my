@@ -1,0 +1,96 @@
+{
+  "brandName": "翻墙软件",
+  "englishBrandName": "",
+  "domain": "https://fanqiangruanjian.my",
+  "host": "fanqiangruanjian.my",
+  "language": "zh-CN",
+  "tagline": "找对软件，轻松连接。",
+  "subtitle": "翻墙软件推荐、代理客户端、VPN指南、官方安装入口与机场订阅研究。",
+  "visualTheme": "Software Studio · 软件工作室编辑风",
+  "designTokens": {
+    "bgPrimary": "#FAFCFB",
+    "bgSurface": "#FFFFFF",
+    "brandPrimary": "#186B5B",
+    "brandLight": "#E9F3EE",
+    "inkDark": "#192E2A",
+    "cardSurface": "#F0F6F3",
+    "accentMuted": "#A5C7B8",
+    "textSecondary": "#52645F",
+    "borderSubtle": "#DCE5E1",
+    "codeBg": "#192E2A",
+    "reportDarkBg": "#101827"
+  },
+  "primaryAirport": {
+    "brandId": "brand-guangsuyun",
+    "name": "光速云",
+    "slug": "guangsuyun",
+    "affiliateUrl": "https://sahude.gsyvipaff.com/#/?code=keqgvT5Y",
+    "promoCode": "AMM",
+    "foundedYear": 2020
+  },
+  "contact": {
+    "telegramHandle": "@XXFF555333",
+    "telegramUrl": "https://t.me/XXFF555333"
+  },
+  "chartWatermark": "翻墙软件 · fanqiangruanjian.my",
+  "defaultIndexable": true,
+  "canonicalNamespace": {
+    "softwareDirectory": "/software/",
+    "platformHubPattern": "/software/{platform}/",
+    "clientDossierPattern": "/software/{slug}/",
+    "brandDossierPattern": "/brands/{slug}/"
+  },
+  "fixedCommercialOrder": [
+    "光速云",
+    "暮光加速",
+    "飞猫云",
+    "微风网络",
+    "大佬云",
+    "星岛梦",
+    "极连云",
+    "速界",
+    "隐形人",
+    "U1S1",
+    "唯兔云",
+    "光年梯",
+    "快狸",
+    "二猫云",
+    "Roxi"
+  ],
+  "homepageRepresentativePlans": [
+    {
+      "name": "极速版",
+      "price": 25,
+      "currency": "CNY",
+      "cycle": "月付",
+      "traffic": "168GB/月"
+    },
+    {
+      "name": "量子版",
+      "price": 68,
+      "currency": "CNY",
+      "cycle": "月付",
+      "traffic": "568GB/月"
+    },
+    {
+      "name": "轻量版",
+      "price": 99,
+      "currency": "CNY",
+      "cycle": "年付",
+      "traffic": "69GB/月"
+    },
+    {
+      "name": "致敬斯诺克147永久套餐",
+      "price": 147,
+      "currency": "CNY",
+      "cycle": "一次性",
+      "traffic": "247GB总流量"
+    }
+  ],
+  "deployment": {
+    "primary": "Apache",
+    "fallback": "Cloudflare Pages",
+    "buildCommand": "npm run build",
+    "outputDir": "docs/.vitepress/dist"
+  }
+}

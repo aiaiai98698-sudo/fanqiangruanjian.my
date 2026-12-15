@@ -1,0 +1,119 @@
+{
+  "platformCounts": [
+    {
+      "label": "Windows",
+      "count": 10
+    },
+    {
+      "label": "macOS",
+      "count": 11
+    },
+    {
+      "label": "Android",
+      "count": 8
+    },
+    {
+      "label": "iOS",
+      "count": 11
+    },
+    {
+      "label": "Linux",
+      "count": 10
+    },
+    {
+      "label": "OpenWrt",
+      "count": 4
+    }
+  ],
+  "coreCounts": [
+    {
+      "label": "Mihomo (Meta)",
+      "count": 9
+    },
+    {
+      "label": "sing-box",
+      "count": 11
+    },
+    {
+      "label": "Xray / v2ray",
+      "count": 5
+    },
+    {
+      "label": "自研 / Surge / Stash",
+      "count": 7
+    }
+  ],
+  "priceDistribution": [
+    {
+      "label": "月付",
+      "count": 93
+    },
+    {
+      "label": "年付",
+      "count": 67
+    },
+    {
+      "label": "一次性",
+      "count": 36
+    },
+    {
+      "label": "季付",
+      "count": 19
+    },
+    {
+      "label": "半年付",
+      "count": 16
+    }
+  ],
+  "unitCostPlans": [],
+  "entitlementOverview": [
+    {
+      "label": "明确支持第三方订阅",
+      "count": 17
+    },
+    {
+      "label": "资料提示专属端/有限制",
+      "count": 4
+    },
+    {
+      "label": "原清单未完整写明名单",
+      "count": 13
+    }
+  ],
+  "priceHistorySummary": [
+    {
+      "label": "非历史品牌套餐记录 (29家)",
+      "count": 129
+    },
+    {
+      "label": "历史档案品牌记录 (5家)",
+      "count": 102
+    },
+    {
+      "label": "原始表格合计记录",
+      "count": 231
+    }
+  ],
+  "evidenceStats": [
+    {
+      "label": "34家品牌资料覆盖",
+      "value": 34,
+      "total": 34
+    },
+    {
+      "label": "具备实测截图品牌",
+      "value": 18,
+      "total": 34
+    },
+    {
+      "label": "28款客户端档案",
+      "value": 28,
+      "total": 28
+    },
+    {
+      "label": "已核验GitHub发行版",
+      "value": 15,
+      "total": 28
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "updatedAt": "2026-12-15",
+  "spec": "上线前搜索引擎 SEO/GEO/AEO 基础设施初始化 V6.0",
+  "domain": "https://fanqiangruanjian.my",
+  "domainSource": "PROJECT_IDENTITY.json",
+  "stage": "awaiting-deployment",
+  "localGateStatus": "local-pass",
+  "indexableDefault": true,
+  "completedMilestones": [
+    "v2_baseline_readonly_audit",
+    "v2_four_p2_fixes_implemented_and_retested",
+    "v6_head_og_twitter_verification_hooks",
+    "v6_indexnow_dedup_incremental_cli",
+    "v6_reusable_audit_prelaunch_script",
+    "apache_and_cloudflare_pages_configs_prepared"
+  ],
+  "pendingExternalMilestones": [
+    "production_deployment_to_fanqiangruanjian.my",
+    "online_https_redirect_404_robots_sitemap_verification",
+    "search_console_and_bing_ownership_verification",
+    "sitemap_and_optional_indexnow_live_submission"
+  ]
+}

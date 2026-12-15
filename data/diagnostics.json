@@ -1,0 +1,128 @@
+{
+  "categories": [
+    {
+      "id": "install-fail",
+      "title": "软件无法安装或安装包架构错误",
+      "affectedOS": [
+        "Windows",
+        "macOS",
+        "Android",
+        "Linux",
+        "OpenWrt"
+      ],
+      "checks": [
+        "核对系统位数与 CPU 架构（Windows/Linux 区分 x64 与 ARM64；macOS 区分 Apple Silicon arm64 与 Intel x86_64；Android 多数现代机型为 arm64-v8a）。",
+        "确认文件来源为官方 GitHub Releases 或官方应用商店，核对 SHA-256 校验值排除下载损坏。",
+        "macOS 首次运行开源客户端请查看系统「隐私与安全性」弹窗说明，不盲目全局关闭 SIP 或 Gatekeeper。"
+      ],
+      "recovery": "删除损坏安装包后重新从官方发行页获取对应架构安装包。",
+      "guideUrl": "/diagnostics/install-and-launch-failures/"
+    },
+    {
+      "id": "launch-fail",
+      "title": "软件无法启动或闪退",
+      "affectedOS": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "checks": [
+        "检查是否同时开启了多个代理软件或旧版残留内核进程（端口 7890 / 10808 被占用）。",
+        "Windows 确认系统已安装对应 WebView2 运行时（Tauri 客户端如 Clash Verge Rev 依赖系统 WebView2）。",
+        "查看客户端日志文件定位端口冲突或配置文件语法错误。"
+      ],
+      "recovery": "备份配置目录后重置本地配置为默认空白模板，逐项排查端口占用。",
+      "guideUrl": "/diagnostics/install-and-launch-failures/"
+    },
+    {
+      "id": "sub-import-fail",
+      "title": "订阅导入失败或提示格式不兼容",
+      "affectedOS": [
+        "Windows",
+        "macOS",
+        "Android",
+        "iOS",
+        "Linux",
+        "OpenWrt"
+      ],
+      "checks": [
+        "核对订阅格式与客户端是否匹配：Clash / Mihomo 需 YAML 配置，v2rayN/v2rayNG 常规使用 Base64 节点订阅，sing-box 原生需 JSON。",
+        "在浏览器或本地检查订阅链接是否拼写完整、未附带多余空格或中文标点（切勿将真实订阅发给第三方在线转换网站）。",
+        "排查是否因旧代理未关闭导致更新订阅请求超时。"
+      ],
+      "recovery": "关闭系统代理后重试更新订阅，或在客户端选择与自身内核一致的订阅入口。",
+      "guideUrl": "/diagnostics/subscription-import-update-errors/"
+    },
+    {
+      "id": "node-timeout",
+      "title": "订阅成功但节点全部超时或无法联网",
+      "affectedOS": [
+        "Windows",
+        "macOS",
+        "Android",
+        "iOS",
+        "Linux",
+        "OpenWrt"
+      ],
+      "checks": [
+        "首要核对本机系统日期与时间（误差超过 60–90 秒会导致 VMess / TLS / VLESS 握手全部失败）。",
+        "确认机场套餐是否在有效期内且流量未耗尽。",
+        "切换系统代理模式与 TUN 模式交叉验证，检查是否有其他 VPN 软件或加速器占用了系统路由。"
+      ],
+      "recovery": "开启系统自动时间同步，仅保留单一代理客户端运行后再测试节点延迟。",
+      "guideUrl": "/diagnostics/tun-and-system-proxy-conflicts/"
+    },
+    {
+      "id": "tun-conflict",
+      "title": "TUN 模式异常或虚拟网卡权限受阻",
+      "affectedOS": [
+        "Windows",
+        "macOS",
+        "Android",
+        "iOS"
+      ],
+      "checks": [
+        "Windows 桌面端开启 TUN 通常需要以管理员权限安装服务模式（Service Mode），切勿直接关闭系统防火墙。",
+        "Android / iOS 同一时间只能激活一个系统 VPN 配置，需关闭其它 VPN 或广告拦截 VPN 后再启动。",
+        "检查当前配置文件中是否存在错误的 DNS fake-ip 网段冲突。"
+      ],
+      "recovery": "先关闭 TUN 模式恢复普通系统代理，卸载重装虚拟网卡服务后再按官方步骤启用。",
+      "guideUrl": "/diagnostics/tun-and-system-proxy-conflicts/"
+    },
+    {
+      "id": "dns-partial",
+      "title": "连接后部分应用或网页不可用（DNS / 分流异常）",
+      "affectedOS": [
+        "Windows",
+        "macOS",
+        "Android",
+        "iOS",
+        "Linux",
+        "OpenWrt"
+      ],
+      "checks": [
+        "区分浏览器生效但命令行/桌面客户端不生效（系统代理仅覆盖部分应用，需配置终端环境变量或启用 TUN）。",
+        "排查本地 DNS 污染或 Fake-IP 缓存未清理导致的域名解析错误。",
+        "核对规则分流模式（直连 / 规则 / 全局）是否将目标域名误判为直连。"
+      ],
+      "recovery": "刷新本地 DNS 缓存并切回规则默认 DNS 配置，验证目标站点是否恢复。",
+      "guideUrl": "/diagnostics/dns-and-partial-app-failures/"
+    },
+    {
+      "id": "post-exit-broken",
+      "title": "退出代理软件后系统无法正常上网",
+      "affectedOS": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "checks": [
+        "软件异常崩溃或强制结束进程时，系统 HTTP/SOCKS 代理地址（如 127.0.0.1:7890）未能自动还原。",
+        "检查系统网络设置中的「手动代理开关」是否仍处于开启状态。",
+        "排查退出前 TUN 虚拟网卡或自定义 DNS（127.0.0.1 / 198.18.0.2）是否仍留在网卡配置中。"
+      ],
+      "recovery": "在系统网络设置中关闭手动代理并将 DNS 恢复为自动获取（DHCP）。",
+      "guideUrl": "/diagnostics/post-exit-network-recovery/"
+    }
+  ]
+}

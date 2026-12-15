@@ -1,0 +1,241 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--ss-bg);
+  color: var(--ss-ink);
+  font-family: var(--ss-font-sans);
+  line-height: 1.72;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
+}
+
+img,
+svg {
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: var(--ss-brand);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+a:hover {
+  color: var(--ss-brand-hover);
+}
+
+.ss-container {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Override VitePress narrow 688px doc column & hide default English On this page bar */
+.VPLocalNav {
+  display: none !important;
+}
+
+.VPDoc {
+  padding: 28px 24px 64px !important;
+}
+
+.VPDoc .container {
+  max-width: 1240px !important;
+  margin: 0 auto !important;
+}
+
+.VPDoc .content {
+  max-width: 100% !important;
+  padding: 0 !important;
+}
+
+.VPDoc .content-container {
+  max-width: 1200px !important;
+  margin: 0 auto !important;
+}
+
+/* Desktop Sticky Outline TOC for long-form pillar pages */
+.VPDoc.has-aside .container {
+  max-width: 1240px !important;
+  display: flex !important;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 36px;
+}
+
+.VPDoc.has-aside .content {
+  flex: 1 1 auto;
+  min-width: 0;
+  max-width: 920px !important;
+}
+
+.VPDoc.has-aside .content-container {
+  max-width: 100% !important;
+  margin: 0 !important;
+}
+
+.VPDoc.has-aside .aside {
+  display: block !important;
+  position: sticky !important;
+  top: 84px !important;
+  align-self: flex-start !important;
+  width: 268px !important;
+  flex-shrink: 0;
+  max-height: calc(100vh - 124px) !important;
+  overflow-y: auto !important;
+  padding-left: 0 !important;
+  order: 2;
+}
+
+.VPDoc.has-aside .aside-container {
+  position: static !important;
+  width: 100% !important;
+  height: auto !important;
+  padding-top: 0 !important;
+  overflow: visible !important;
+}
+
+.VPDoc.has-aside .aside-curtain {
+  display: none !important;
+}
+
+.VPDocAsideOutline .outline-title {
+  font-size: 0.88rem;
+  font-weight: 800;
+  color: var(--ss-ink);
+}
+
+.VPDocAsideOutline .outline-marker {
+  background-color: var(--ss-brand) !important;
+}
+
+.VPDocAsideOutline .outline-link {
+  font-size: 0.8rem;
+  line-height: 1.4;
+  padding: 2px 0;
+  color: var(--ss-muted);
+}
+
+.VPDocAsideOutline .outline-link:hover,
+.VPDocAsideOutline .outline-link.active {
+  color: var(--ss-brand) !important;
+}
+
+@media (max-width: 1180px) {
+  .VPDoc.has-aside .container {
+    display: block !important;
+  }
+  .VPDoc.has-aside .aside {
+    display: none !important;
+  }
+  .VPDoc.has-aside .content {
+    max-width: 100% !important;
+  }
+}
+
+/* Full-bleed homepage hero with aligned 1240px section container */
+.ss-home-page .VPDoc {
+  padding: 0 0 48px !important;
+}
+
+.ss-home-page .VPDoc .container,
+.ss-home-page .VPDoc .content-container {
+  max-width: 100% !important;
+  padding: 0 !important;
+}
+
+.ss-home-page .ss-container {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 16px 24px 32px;
+}
+
+.vp-doc h1 {
+  font-size: clamp(1.65rem, 3vw, 2.25rem);
+  font-weight: 800;
+  line-height: 1.25;
+  letter-spacing: -0.015em;
+  color: var(--ss-ink);
+  margin: 0 0 1rem;
+}
+
+.vp-doc h2 {
+  font-size: clamp(1.25rem, 2.2vw, 1.55rem);
+  font-weight: 700;
+  color: var(--ss-ink);
+  border-top: none !important;
+  border-bottom: 1px solid var(--ss-border);
+  padding-bottom: 0.45rem;
+  margin: 2.25rem 0 1rem;
+}
+
+.vp-doc h3 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--ss-ink);
+  margin: 1.5rem 0 0.65rem;
+}
+
+.vp-doc table {
+  display: block;
+  width: 100%;
+  overflow-x: auto;
+  border-collapse: collapse;
+  margin: 1.2rem 0;
+  background: var(--ss-surface);
+  border: 1px solid var(--ss-border);
+  border-radius: 6px;
+}
+
+.vp-doc th {
+  background: var(--ss-card);
+  color: var(--ss-ink);
+  font-weight: 700;
+  font-size: 0.88rem;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.vp-doc th,
+.vp-doc td {
+  padding: 10px 14px;
+  border-bottom: 1px solid var(--ss-border);
+  font-size: 0.92rem;
+}
+
+.vp-doc div[class*='language-'] {
+  background-color: var(--ss-code-bg) !important;
+  border-radius: 8px;
+  border: 1px solid #26423C;
+  overflow-x: auto;
+}
+
+.ss-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  border: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

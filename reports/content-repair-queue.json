@@ -1,0 +1,24 @@
+{
+  "generatedAt": "2026-12-15",
+  "spec": "上线前搜索引擎 SEO/GEO/AEO 基础设施初始化 V6.0",
+  "openBlockers": {
+    "S_P0": 0,
+    "A_P1": 0,
+    "B_P2": 0,
+    "C_P3": 1
+  },
+  "closedItemsFromV2": [
+    { "issueId": "V2-001", "status": "FIXED", "note": "46 页 h1->h3 跳跃全部消除" },
+    { "issueId": "V2-002", "status": "FIXED", "note": "18 篇 AI/短剧/教程/故障子页 FAQ 段落重写完成" },
+    { "issueId": "V2-003", "status": "FIXED", "note": "404.html 已停止输出 /404/ canonical 与 og:url" },
+    { "issueId": "V2-004", "status": "FIXED", "note": "补充 /search/ 站内显式锚链接（保留 noindex）" }
+  ],
+  "deferredBacklog": [
+    {
+      "issueId": "V2-005",
+      "priority": "P3 / C",
+      "scope": "19 家普通收录品牌（1,471–1,935 汉字）与 18 款次级客户端（1,300–1,804 汉字）",
+      "reason": "当前基础事实结构、价格表、官方来源与 FAQ 已完整；待上线接入 Search Console 真实曝光数据后，按长尾搜索需求增量扩写（不阻塞发布）。"
+    }
+  ]
+}

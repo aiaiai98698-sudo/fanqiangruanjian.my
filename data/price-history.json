@@ -1,0 +1,7 @@
+{
+  "rawPriceRowsParsed": 231,
+  "deduplicatedPlanCount": 231,
+  "historicalBrandPlans": 231,
+  "activeVendorReportedPlans": 0,
+  "note": "保留全部原始表格价格记录与去重套餐数；历史品牌套餐明确标记 historical，未核验现行在售状态。"
+}

@@ -1,0 +1,72 @@
+{
+  "generatedAt": "2026-12-14",
+  "archives": [
+    {
+      "key": "charts",
+      "filename": "机场品牌图表样式.txt",
+      "sizeBytes": 32798,
+      "preservedReadOnly": true
+    },
+    {
+      "key": "matrix",
+      "filename": "通用全站内容矩阵生产系统 V3.0.txt",
+      "sizeBytes": 55200,
+      "preservedReadOnly": true
+    },
+    {
+      "key": "clients",
+      "filename": "通用机场代理客户端大全与SEO_GEO_AEO知识库_V2.0.txt",
+      "sizeBytes": 128894,
+      "preservedReadOnly": true
+    },
+    {
+      "key": "resources",
+      "filename": "通用免费资源分享大全与SEO_GEO_AEO知识库_V1.0.txt",
+      "sizeBytes": 168556,
+      "preservedReadOnly": true
+    },
+    {
+      "key": "aiTools",
+      "filename": "通用AI工具大全与SEO_GEO_AEO知识库_V1.0.txt",
+      "sizeBytes": 155625,
+      "preservedReadOnly": true
+    },
+    {
+      "key": "brands",
+      "filename": "推广机场品牌清单_SEO_GEO_AEO全品牌增强版_V2.2.txt",
+      "sizeBytes": 397118,
+      "preservedReadOnly": true
+    },
+    {
+      "key": "guangsuyun",
+      "filename": "主推光速云品牌信息.txt",
+      "sizeBytes": 4837,
+      "preservedReadOnly": true
+    },
+    {
+      "key": "shortDrama",
+      "filename": "通用AI短剧与AI漫剧制作大全及SEO_GEO_AEO知识库 V1.0.txt",
+      "sizeBytes": 163678,
+      "preservedReadOnly": true
+    },
+    {
+      "key": "fusion",
+      "filename": "八份知识资料融合补充指令 V2.0.txt",
+      "sizeBytes": 9927,
+      "preservedReadOnly": true
+    }
+  ],
+  "stats": {
+    "brands": 34,
+    "commercialBrands": 15,
+    "normalBrands": 19,
+    "rawPriceRowsParsed": 231,
+    "deduplicatedPlans": 231,
+    "clients": 28,
+    "aiTools": 45,
+    "freeResources": 48,
+    "shortDramaTools": 40,
+    "keywordsTotal": 2771,
+    "questionsTotal": 687
+  }
+}

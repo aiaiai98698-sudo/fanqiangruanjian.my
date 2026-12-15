@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="132" height="32" viewBox="0 0 132 32" fill="none" aria-label="翻墙软件 移动端 Logo">
+  <rect x="1" y="2" width="28" height="28" rx="5" fill="#192E2A"/>
+  <rect x="3" y="4" width="24" height="5" rx="2" fill="#186B5B"/>
+  <path d="M7 15.5L12 19L7 22.5" stroke="#E9F3EE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M16 15C19 15 21.5 16.5 23.5 19" stroke="#34D399" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="23.5" cy="19" r="2" fill="#34D399"/>
+  <text x="36" y="21.5" fill="#192E2A" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif" font-size="15" font-weight="700">翻墙软件</text>
+</svg>

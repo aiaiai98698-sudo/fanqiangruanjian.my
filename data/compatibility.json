@@ -1,0 +1,454 @@
+{
+  "schemaVersion": "1.0",
+  "statuses": [
+    {
+      "code": "documented",
+      "label": "资料支持"
+    },
+    {
+      "code": "measured",
+      "label": "实际测试支持"
+    },
+    {
+      "code": "conditional",
+      "label": "有条件支持"
+    },
+    {
+      "code": "unsupported",
+      "label": "明确不支持"
+    },
+    {
+      "code": "unknown",
+      "label": "资料未说明"
+    },
+    {
+      "code": "not_tested",
+      "label": "尚未实测"
+    }
+  ],
+  "cores": [
+    {
+      "coreId": "mihomo",
+      "name": "Mihomo (原 Clash.Meta)",
+      "protocols": [
+        "Shadowsocks",
+        "VMess",
+        "VLESS",
+        "Trojan",
+        "Hysteria 2",
+        "TUIC",
+        "WireGuard",
+        "AnyTLS"
+      ],
+      "configFormats": [
+        "Clash YAML",
+        "Mihomo YAML"
+      ],
+      "clients": [
+        "clash-verge-rev",
+        "flclash",
+        "clash-nyanpasu",
+        "clash-mi",
+        "clash-party",
+        "clash-meta-for-android",
+        "openclash",
+        "nikki"
+      ],
+      "note": "Mihomo 是网络内核，不是单一图形软件；上述客户端将其封装为可操作界面。"
+    },
+    {
+      "coreId": "sing-box",
+      "name": "sing-box",
+      "protocols": [
+        "VLESS",
+        "VMess",
+        "Trojan",
+        "Shadowsocks",
+        "Hysteria 2",
+        "TUIC",
+        "WireGuard",
+        "SSH"
+      ],
+      "configFormats": [
+        "sing-box JSON"
+      ],
+      "clients": [
+        "hiddify",
+        "karing",
+        "nekobox-android",
+        "sing-box-android",
+        "sing-box-ios",
+        "sing-box-macos",
+        "sing-box-desktop",
+        "passwall2",
+        "homeproxy"
+      ],
+      "note": "sing-box 原生配置为 JSON；部分客户端（如 Hiddify、Karing）内置转换器以兼容 Clash YAML 订阅。"
+    },
+    {
+      "coreId": "xray",
+      "name": "Xray-core",
+      "protocols": [
+        "VLESS",
+        "VMess",
+        "Trojan",
+        "Shadowsocks",
+        "WireGuard"
+      ],
+      "configFormats": [
+        "Xray JSON",
+        "URI 链接"
+      ],
+      "clients": [
+        "v2rayn",
+        "v2rayng",
+        "v2raya",
+        "passwall2",
+        "streisand"
+      ],
+      "note": "不支持直接加载 Clash YAML 规则集，需使用 Base64 / URI 订阅或客户端内置转换。"
+    }
+  ],
+  "brandSupportSummary": [
+    {
+      "brandId": "brand-guangsuyun",
+      "slug": "guangsuyun",
+      "name": "光速云",
+      "rank": 1,
+      "subscriptionNote": "自研客户端及Clash、Shadowrocket；具体系统及套餐限制需核对",
+      "networkNote": "资料列IEPL、企业级内网专线、部分套餐IPLC、VLESS；香港20、台湾5、日本10、新加坡10、美国10、马来西亚2",
+      "statusLabel": "资料支持",
+      "testStatusLabel": "部分实测（待复核）"
+    },
+    {
+      "brandId": "brand-twilight",
+      "slug": "twilight",
+      "name": "暮光加速",
+      "rank": 2,
+      "subscriptionNote": "资料列Windows、macOS、iOS、Android、Linux及多设备在线；具体第三方订阅未确认",
+      "networkNote": "品牌资料称BGP智能调度及专线级出口，未统一给出协议",
+      "statusLabel": "资料支持",
+      "testStatusLabel": "尚未实测"
+    },
+    {
+      "brandId": "brand-flycat",
+      "slug": "flycat",
+      "name": "飞猫云",
+      "rank": 3,
+      "subscriptionNote": "专属客户端下载登录；第三方订阅政策未明确",
+      "networkNote": "资料强调亚太及欧美节点；协议与具体线路未统一标注",
+      "statusLabel": "资料支持",
+      "testStatusLabel": "尚未实测"
+    },
+    {
+      "brandId": "brand-breezenet",
+      "slug": "breezenet",
+      "name": "微风网络",
+      "rank": 4,
+      "subscriptionNote": "原清单未统一明确具体订阅客户端名单",
+      "networkNote": "资料列IEPL、VLESS及香港、新加坡、日本、美国原生IP宣传",
+      "statusLabel": "资料支持",
+      "testStatusLabel": "尚未实测"
+    },
+    {
+      "brandId": "brand-dalaoyun",
+      "slug": "dalaoyun",
+      "name": "大佬云",
+      "rank": 5,
+      "subscriptionNote": "资料列自研客户端及第三方订阅，具体软件未列",
+      "networkNote": "资料列IEPL、VLESS，2024年运营",
+      "statusLabel": "资料支持",
+      "testStatusLabel": "尚未实测"
+    },
+    {
+      "brandId": "brand-xingdaomeng",
+      "slug": "xingdaomeng",
+      "name": "星岛梦",
+      "rank": 6,
+      "subscriptionNote": "品牌资料称不限设备，实际同时在线及第三方订阅条件未明",
+      "networkNote": "资料列IEPL、1倍流量、多个地区；具体协议未统一给出",
+      "statusLabel": "资料支持",
+      "testStatusLabel": "尚未实测"
+    },
+    {
+      "brandId": "brand-jilianyun",
+      "slug": "jilianyun",
+      "name": "极连云",
+      "rank": 7,
+      "subscriptionNote": "自研客户端与第三方客户端资料，具体软件未明确",
+      "networkNote": "资料列IEPL，2024年运营；具体协议未标注",
+      "statusLabel": "资料支持",
+      "testStatusLabel": "尚未实测"
+    },
+    {
+      "brandId": "brand-speedworld",
+      "slug": "speedworld",
+      "name": "速界",
+      "rank": 8,
+      "subscriptionNote": "资料列自研客户端与第三方订阅，具体软件支持待核对",
+      "networkNote": "资料列IEPL、VLESS，2024年运营",
+      "statusLabel": "资料支持",
+      "testStatusLabel": "尚未实测"
+    },
+    {
+      "brandId": "brand-invisible",
+      "slug": "invisible",
+      "name": "隐形人",
+      "rank": 9,
+      "subscriptionNote": "原文明确专属客户端，不提供订阅链接",
+      "networkNote": "资料列IPLC；协议未标注",
+      "statusLabel": "资料支持",
+      "testStatusLabel": "尚未实测"
+    },
+    {
+      "brandId": "brand-u1s1",
+      "slug": "u1s1",
+      "name": "U1S1",
+      "rank": 10,
+      "subscriptionNote": "品牌称不限设备同时连接；具体客户端及协议未明确",
+      "networkNote": "资料列IPLC、2025年运营、2000Mbps标称带宽",
+      "statusLabel": "资料支持",
+      "testStatusLabel": "尚未实测"
+    },
+    {
+      "brandId": "brand-weitu",
+      "slug": "weitu",
+      "name": "唯兔云",
+      "rank": 11,
+      "subscriptionNote": "品牌称不限设备，具体客户端兼容名单未给出",
+      "networkNote": "资料列IPLC、Trojan及1倍流量",
+      "statusLabel": "资料支持",
+      "testStatusLabel": "尚未实测"
+    },
+    {
+      "brandId": "brand-guangnianti",
+      "slug": "guangnianti",
+      "name": "光年梯",
+      "rank": 12,
+      "subscriptionNote": "自研客户端与第三方订阅；具体兼容软件需核对",
+      "networkNote": "资料列IEPL、VLESS，2025年运营",
+      "statusLabel": "资料支持",
+      "testStatusLabel": "尚未实测"
+    },
+    {
+      "brandId": "brand-kuaili",
+      "slug": "kuaili",
+      "name": "快狸",
+      "rank": 13,
+      "subscriptionNote": "自研客户端；Clash与Shadowrocket仅限一次性订阅，当前无对应一次性价格表",
+      "networkNote": "资料列内网穿透专线、VLESS及多地区",
+      "statusLabel": "资料支持",
+      "testStatusLabel": "尚未实测"
+    },
+    {
+      "brandId": "brand-ermaoyun",
+      "slug": "ermaoyun",
+      "name": "二猫云",
+      "rank": 14,
+      "subscriptionNote": "定制客户端；具体通用订阅范围未明确",
+      "networkNote": "资料列IEPL、VLESS及多设备宣传",
+      "statusLabel": "资料支持",
+      "testStatusLabel": "尚未实测"
+    },
+    {
+      "brandId": "brand-roxi",
+      "slug": "roxi",
+      "name": "Roxi",
+      "rank": 15,
+      "subscriptionNote": "VIP 3台、SVIP 5台、免费1台同时在线；客户端和协议未给出",
+      "networkNote": "VIP资料列20+地区IEPL、标称500M；SVIP标称1000M与住宅家宽权益",
+      "statusLabel": "资料支持",
+      "testStatusLabel": "尚未实测"
+    },
+    {
+      "brandId": "brand-xiaoming-cloud",
+      "slug": "xiaoming-cloud",
+      "name": "小明 Cloud",
+      "rank": 16,
+      "subscriptionNote": "资料列Clash、Shadowrocket第三方订阅",
+      "networkNote": "资料列内网穿透专线、VLESS、多个地区；香港及新加坡Gomami线路资料",
+      "statusLabel": "资料支持",
+      "testStatusLabel": "尚未实测"
+    },
+    {
+      "brandId": "brand-worryfree",
+      "slug": "worryfree",
+      "name": "无忧链接",
+      "rank": 17,
+      "subscriptionNote": "详细正文为专属客户端；旧汇总第三方订阅说法不同",
+      "networkNote": "资料称无倍率、不限速及覆盖香港、新加坡、日本、美国；协议未给",
+      "statusLabel": "资料支持",
+      "testStatusLabel": "尚未实测"
+    },
+    {
+      "brandId": "brand-firefly",
+      "slug": "firefly",
+      "name": "Firefly",
+      "rank": 18,
+      "subscriptionNote": "正文注明专属客户端且无订阅；其他宣传称不限客户端，需核对",
+      "networkNote": "资料列IPLC、VLESS及港新日美原生IP宣传",
+      "statusLabel": "资料支持",
+      "testStatusLabel": "尚未实测"
+    },
+    {
+      "brandId": "brand-yuzoucloud",
+      "slug": "yuzoucloud",
+      "name": "宇宙云",
+      "rank": 19,
+      "subscriptionNote": "使用方式未提供",
+      "networkNote": "历史资料列VLESS、60+节点及三网优化",
+      "statusLabel": "资料支持",
+      "testStatusLabel": "尚未实测"
+    },
+    {
+      "brandId": "brand-civetnet",
+      "slug": "civetnet",
+      "name": "灵猫网络",
+      "rank": 20,
+      "subscriptionNote": "专属客户端登录，不提供订阅链接",
+      "networkNote": "资料列1倍流量与多地区；协议未标注",
+      "statusLabel": "资料支持",
+      "testStatusLabel": "尚未实测"
+    },
+    {
+      "brandId": "brand-yifanyun",
+      "slug": "yifanyun",
+      "name": "一翻云",
+      "rank": 21,
+      "subscriptionNote": "具体订阅格式及客户端清单未给出；品牌称不限设备",
+      "networkNote": "品牌资料列IEPL、住宅IP、Hysteria 2、VLESS-Reality、Shadowsocks",
+      "statusLabel": "资料支持",
+      "testStatusLabel": "尚未实测"
+    },
+    {
+      "brandId": "brand-sogoyun",
+      "slug": "sogoyun",
+      "name": "SOGO云",
+      "rank": 22,
+      "subscriptionNote": "自研客户端，资料列四大系统及主流软路由；正文注明不提供订阅",
+      "networkNote": "资料列IEPL、BGP、VLESS、15个国家和地区",
+      "statusLabel": "资料支持",
+      "testStatusLabel": "尚未实测"
+    },
+    {
+      "brandId": "brand-kexinyun",
+      "slug": "kexinyun",
+      "name": "可信云",
+      "rank": 23,
+      "subscriptionNote": "资料列第三方客户端支持，软件名单与自研情况未给",
+      "networkNote": "资料列IEPL、VLESS，2024年运营",
+      "statusLabel": "资料支持",
+      "testStatusLabel": "尚未实测"
+    },
+    {
+      "brandId": "brand-flashleap",
+      "slug": "flashleap",
+      "name": "闪跃",
+      "rank": 24,
+      "subscriptionNote": "专属客户端登录，不提供订阅链接",
+      "networkNote": "品牌资料列IPLC、骨干网及原生IP宣传；协议未标注",
+      "statusLabel": "资料支持",
+      "testStatusLabel": "尚未实测"
+    },
+    {
+      "brandId": "brand-globalcloud",
+      "slug": "globalcloud",
+      "name": "全球云",
+      "rank": 25,
+      "subscriptionNote": "专属客户端，无订阅链接",
+      "networkNote": "资料列IPLC/IEPL中转、Trojan/Shadowsocks及60+节点宣传",
+      "statusLabel": "资料支持",
+      "testStatusLabel": "尚未实测"
+    },
+    {
+      "brandId": "brand-shandianshu",
+      "slug": "shandianshu",
+      "name": "闪电鼠",
+      "rank": 26,
+      "subscriptionNote": "自研客户端与第三方订阅；具体软件未知",
+      "networkNote": "资料列IEPL、VLESS，2024年运营",
+      "statusLabel": "资料支持",
+      "testStatusLabel": "尚未实测"
+    },
+    {
+      "brandId": "brand-yunjiexian",
+      "slug": "yunjiexian",
+      "name": "云界线",
+      "rank": 27,
+      "subscriptionNote": "自研客户端及第三方订阅，具体软件未知",
+      "networkNote": "资料列IEPL、VLESS，2024年运营",
+      "statusLabel": "资料支持",
+      "testStatusLabel": "尚未实测"
+    },
+    {
+      "brandId": "brand-liulianyun",
+      "slug": "liulianyun",
+      "name": "榴莲云",
+      "rank": 28,
+      "subscriptionNote": "自研客户端及第三方订阅资料，具体软件未给",
+      "networkNote": "资料列IEPL，2024年运营；协议未统一提供",
+      "statusLabel": "资料支持",
+      "testStatusLabel": "尚未实测"
+    },
+    {
+      "brandId": "brand-shenxing",
+      "slug": "shenxing",
+      "name": "神行加速",
+      "rank": 29,
+      "subscriptionNote": "自研客户端与第三方订阅，具体软件未知",
+      "networkNote": "资料列IEPL、VLESS，2024年运营",
+      "statusLabel": "资料支持",
+      "testStatusLabel": "尚未实测"
+    },
+    {
+      "brandId": "brand-huanqiuti",
+      "slug": "huanqiuti",
+      "name": "环球梯",
+      "rank": 30,
+      "subscriptionNote": "自研客户端及第三方订阅，具体软件未知",
+      "networkNote": "资料列IEPL、VLESS，2024年运营",
+      "statusLabel": "资料支持",
+      "testStatusLabel": "尚未实测"
+    },
+    {
+      "brandId": "brand-tiziyun",
+      "slug": "tiziyun",
+      "name": "梯子云",
+      "rank": 31,
+      "subscriptionNote": "全平台自研客户端与通用订阅，具体软件格式仍待核对",
+      "networkNote": "资料列IEPL、VLESS、60+节点、2Gbps+及500Mbps高峰冗余宣传",
+      "statusLabel": "资料支持",
+      "testStatusLabel": "尚未实测"
+    },
+    {
+      "brandId": "brand-lingdongcloud",
+      "slug": "lingdongcloud",
+      "name": "灵动云",
+      "rank": 32,
+      "subscriptionNote": "当前客户端与订阅支持未知",
+      "networkNote": "历史资料列IEPL及VLESS，站点文案混提Trojan；2025年开业资料",
+      "statusLabel": "资料支持",
+      "testStatusLabel": "尚未实测"
+    },
+    {
+      "brandId": "brand-wavenet",
+      "slug": "wavenet",
+      "name": "浪网",
+      "rank": 33,
+      "subscriptionNote": "客户端、设备与订阅未提供",
+      "networkNote": "2026-08-09历史资料标IEPL，具体协议未知",
+      "statusLabel": "资料支持",
+      "testStatusLabel": "尚未实测"
+    },
+    {
+      "brandId": "brand-edgenova",
+      "slug": "edgenova",
+      "name": "边缘节点",
+      "rank": 34,
+      "subscriptionNote": "具体客户端、协议、设备条件未给",
+      "networkNote": "历史资料列高速直连/IPLC及多线路自动分配",
+      "statusLabel": "资料支持",
+      "testStatusLabel": "尚未实测"
+    }
+  ]
+}

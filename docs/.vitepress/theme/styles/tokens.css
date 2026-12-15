@@ -1,0 +1,42 @@
+:root {
+  /* Software Studio Editorial Design Tokens */
+  --ss-bg: #FAFCFB;
+  --ss-surface: #FFFFFF;
+  --ss-card: #F0F6F3;
+  --ss-brand: #186B5B;
+  --ss-brand-hover: #135548;
+  --ss-brand-light: #E9F3EE;
+  --ss-ink: #192E2A;
+  --ss-accent: #A5C7B8;
+  --ss-muted: #52645F;
+  --ss-border: #DCE5E1;
+  --ss-code-bg: #192E2A;
+  --ss-report-dark: #101827;
+  --ss-report-surface: #182234;
+  --ss-report-border: #2A384F;
+  --ss-warn-bg: #FEF7EC;
+  --ss-warn-ink: #7C4A03;
+  --ss-warn-border: #F3D9B1;
+  --ss-danger-bg: #FEF2F2;
+  --ss-danger-ink: #991B1B;
+  --ss-font-sans: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", system-ui, -apple-system, sans-serif;
+  --ss-font-mono: ui-monospace, SFMono-Regular, "JetBrains Mono", Menlo, Consolas, monospace;
+
+  /* Map to VitePress variables */
+  --vp-c-bg: var(--ss-bg);
+  --vp-c-bg-alt: var(--ss-card);
+  --vp-c-bg-elv: var(--ss-surface);
+  --vp-c-bg-soft: var(--ss-brand-light);
+  --vp-c-text-1: var(--ss-ink);
+  --vp-c-text-2: var(--ss-muted);
+  --vp-c-text-3: #647671;
+  --vp-c-brand-1: var(--ss-brand);
+  --vp-c-brand-2: var(--ss-brand-hover);
+  --vp-c-brand-3: var(--ss-brand);
+  --vp-c-brand-soft: var(--ss-brand-light);
+  --vp-c-divider: var(--ss-border);
+  --vp-c-border: var(--ss-border);
+  --vp-font-family-base: var(--ss-font-sans);
+  --vp-font-family-mono: var(--ss-font-mono);
+  --vp-code-block-bg: var(--ss-code-bg);
+}

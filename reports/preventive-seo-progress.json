@@ -1,0 +1,94 @@
+{
+  "auditedAt": "2026-12-15",
+  "retestedAt": "2026-12-15",
+  "auditSpec": "高级预防性 SEO / GEO / AEO 全站审计 V2.0",
+  "mode": "post_fix_verified",
+  "environment": "local_preview_and_dist",
+  "domain": "https://fanqiangruanjian.my",
+  "indexableDefault": true,
+  "totalHtmlPages": 136,
+  "totalMarkdownPages": 136,
+  "sitemapUrls": 134,
+  "pagefindIndexedPages": 134,
+  "pagefindIndexedWords": 79343,
+  "browserSampleRoutes": 34,
+  "overallCoveragePercent": 91.2,
+  "evaluatedWeightDenominator": 0.9121,
+  "baselineTestedScore": 92.1,
+  "postFixTestedScore": 100.0,
+  "dimensionBreakdown": [
+    {
+      "id": "D1",
+      "name": "抓取、索引与规范化",
+      "weightPercent": 25,
+      "applicableChecks": 8,
+      "evaluatedChecks": 7,
+      "coveragePercent": 87.5,
+      "testedScore": 100.0,
+      "blockedOrNotRun": ["CI-08: 线上生产域名真实 HTTP/Apache/Cloudflare 响应"]
+    },
+    {
+      "id": "D2",
+      "name": "内容原创性与商业合规",
+      "weightPercent": 20,
+      "applicableChecks": 5,
+      "evaluatedChecks": 5,
+      "coveragePercent": 100.0,
+      "testedScore": 100.0,
+      "blockedOrNotRun": []
+    },
+    {
+      "id": "D3",
+      "name": "GEO/AEO 与内容完整性",
+      "weightPercent": 20,
+      "applicableChecks": 5,
+      "evaluatedChecks": 4,
+      "coveragePercent": 80.0,
+      "testedScore": 100.0,
+      "blockedOrNotRun": ["GA-05: 外部 AI 搜索引擎真实抓取与引用监测"]
+    },
+    {
+      "id": "D4",
+      "name": "事实证据及可信度",
+      "weightPercent": 15,
+      "applicableChecks": 4,
+      "evaluatedChecks": 4,
+      "coveragePercent": 100.0,
+      "testedScore": 100.0,
+      "blockedOrNotRun": []
+    },
+    {
+      "id": "D5",
+      "name": "SEO Head、Schema 与 SERP",
+      "weightPercent": 10,
+      "applicableChecks": 3,
+      "evaluatedChecks": 3,
+      "coveragePercent": 100.0,
+      "testedScore": 100.0,
+      "blockedOrNotRun": []
+    },
+    {
+      "id": "D6",
+      "name": "移动体验、性能、搜索与部署",
+      "weightPercent": 10,
+      "applicableChecks": 6,
+      "evaluatedChecks": 5,
+      "coveragePercent": 83.3,
+      "testedScore": 100.0,
+      "blockedOrNotRun": ["UX-06: 生产 CrUX 现场 CWV 与 Google/Bing 站长平台实测覆盖率"]
+    }
+  ],
+  "postFixMetrics": {
+    "headingSkipPages": 0,
+    "unreachableFromHome": 0,
+    "orphanPages": 0,
+    "brokenInternalLinks": 0,
+    "brokenHashAnchors": 0,
+    "crossPageDupParas": 9,
+    "auditContentFailures": 0,
+    "auditContentWarnings": 0,
+    "auditSeoFailures": 0,
+    "auditSeoWarnings": 0,
+    "playwrightMaxCls": 0
+  }
+}

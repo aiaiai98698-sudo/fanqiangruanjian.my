@@ -1,0 +1,104 @@
+[
+  {
+    "id": "vpn-proton-free",
+    "name": "Proton VPN Free",
+    "provider": "Proton AG（瑞士）",
+    "officialUrl": "https://protonvpn.com/free-vpn",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux",
+      "Android",
+      "iOS"
+    ],
+    "serviceIncluded": true,
+    "pricingType": "免费基础版 + 付费升级",
+    "freeQuota": "官方页面注明不限流量（Free 档限定部分节点与单设备）",
+    "deviceLimit": "Free 档支持 1 台设备同时连接（以官网实时条款为准）",
+    "protocols": [
+      "WireGuard",
+      "OpenVPN",
+      "Stealth"
+    ],
+    "privacyClaim": "官方宣称无日志政策并公布第三方独立审计报告摘要",
+    "limitations": "Free 档不可自由指定全部国家/地区节点，不支持 P2P 流量。",
+    "testStatus": "尚未实测",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "vpn-windscribe-free",
+    "name": "Windscribe Free",
+    "provider": "Windscribe Limited（加拿大）",
+    "officialUrl": "https://windscribe.com/",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux",
+      "Android",
+      "iOS",
+      "Browser Extensions"
+    ],
+    "serviceIncluded": true,
+    "pricingType": "免费额度版 + 付费 Pro / 自选节点",
+    "freeQuota": "官方注明注册验证邮箱后通常提供月度限额（未验证额度更低，具体以官网为准）",
+    "deviceLimit": "官方标注不限制同时连接设备数（受限于总流量额度）",
+    "protocols": [
+      "WireGuard",
+      "OpenVPN",
+      "IKEv2"
+    ],
+    "privacyClaim": "官方隐私声明列出不保留持久连接日志或浏览记录",
+    "limitations": "免费节点地区受限，超出月度流量额度后需等待重置或付费升级。",
+    "testStatus": "尚未实测",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "vpn-mullvad",
+    "name": "Mullvad VPN",
+    "provider": "Mullvad VPN AB（瑞典）",
+    "officialUrl": "https://mullvad.net/",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux",
+      "Android",
+      "iOS"
+    ],
+    "serviceIncluded": true,
+    "pricingType": "固定月付商业 VPN",
+    "freeQuota": "无免费版",
+    "deviceLimit": "官方标注标准账户支持最多 5 台设备同时在线",
+    "protocols": [
+      "WireGuard",
+      "OpenVPN"
+    ],
+    "privacyClaim": "支持匿名随机数字账户注册，公开多次独立安全审计报告",
+    "limitations": "侧重隐私通信而非跨境流媒体或特定区域网络加速。",
+    "testStatus": "尚未实测",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "vpn-cloudflare-warp",
+    "name": "Cloudflare WARP (1.1.1.1)",
+    "provider": "Cloudflare, Inc.",
+    "officialUrl": "https://one.one.one.one/",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux",
+      "Android",
+      "iOS"
+    ],
+    "serviceIncluded": true,
+    "pricingType": "免费公共加密通道（含可选 WARP+）",
+    "freeQuota": "基础 WARP 免费使用",
+    "deviceLimit": "按客户端设备激活",
+    "protocols": [
+      "WireGuard (BoringTun) / MASQUE"
+    ],
+    "privacyClaim": "官方隐私政策声明不出售用户浏览数据，保留限期性能诊断日志",
+    "limitations": "自动分配就近 Cloudflare 边缘节点，不能自主切换国家或作为跨境流媒体解锁工具。",
+    "testStatus": "尚未实测",
+    "checkedAt": "2026-12-09"
+  }
+]

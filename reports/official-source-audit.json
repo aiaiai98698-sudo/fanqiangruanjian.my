@@ -1,0 +1,480 @@
+{
+  "auditedAt": "2026-12-14",
+  "totalClients": 28,
+  "records": [
+    {
+      "clientId": "clash-verge-rev",
+      "name": "Clash Verge Rev",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "sourceUrl": "https://github.com/clash-verge-rev/clash-verge-rev",
+      "releaseUrl": "https://github.com/clash-verge-rev/clash-verge-rev/releases/tag/v2.5.10",
+      "releaseVersion": "v2.5.10",
+      "releaseDate": "2026-11-03",
+      "assetCount": 8,
+      "maintenanceStatus": "已核验稳定版",
+      "verificationStatus": "verified_official_release",
+      "checkDetail": "GitHub Releases API (200)",
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "clientId": "v2rayn",
+      "name": "v2rayN",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "sourceUrl": "https://github.com/2dust/v2rayN",
+      "releaseUrl": "https://github.com/2dust/v2rayN/releases/tag/7.25.6",
+      "releaseVersion": "7.25.6",
+      "releaseDate": "2026-10-11",
+      "assetCount": 8,
+      "maintenanceStatus": "已核验稳定版",
+      "verificationStatus": "verified_official_release",
+      "checkDetail": "GitHub Releases API (200)",
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "clientId": "flclash",
+      "name": "FlClash",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Android",
+        "Linux"
+      ],
+      "sourceUrl": "https://github.com/concord-net/FlClash",
+      "releaseUrl": "https://github.com/concord-net/FlClash/releases/tag/v0.9.5",
+      "releaseVersion": "v0.9.5",
+      "releaseDate": "2026-11-26",
+      "assetCount": 8,
+      "maintenanceStatus": "已核验稳定版",
+      "verificationStatus": "verified_official_release",
+      "checkDetail": "GitHub Releases API (200)",
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "clientId": "clash-nyanpasu",
+      "name": "Clash Nyanpasu",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "sourceUrl": "https://github.com/LibNyanpasu/clash-nyanpasu",
+      "releaseUrl": "https://github.com/libnyanpasu/clash-nyanpasu/releases/tag/v2.0.1",
+      "releaseVersion": "v2.0.1",
+      "releaseDate": "2026-10-31",
+      "assetCount": 8,
+      "maintenanceStatus": "已核验稳定版",
+      "verificationStatus": "verified_official_release",
+      "checkDetail": "GitHub Releases API (200)",
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "clientId": "hiddify",
+      "name": "Hiddify",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Android",
+        "iOS",
+        "Linux"
+      ],
+      "sourceUrl": "https://github.com/hiddify/hiddify-app",
+      "releaseUrl": "https://github.com/hiddify/hiddify-app/releases/tag/v5.9.15",
+      "releaseVersion": "v5.9.15",
+      "releaseDate": "2026-11-19",
+      "assetCount": 8,
+      "maintenanceStatus": "已核验稳定版",
+      "verificationStatus": "verified_official_release",
+      "checkDetail": "GitHub Releases API (200)",
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "clientId": "karing",
+      "name": "Karing",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Android",
+        "iOS",
+        "Linux"
+      ],
+      "sourceUrl": "https://github.com/KaringX/karing",
+      "releaseUrl": "https://github.com/KaringX/karing/releases/tag/v1.2.28.3100",
+      "releaseVersion": "v1.2.28.3100",
+      "releaseDate": "2026-12-13",
+      "assetCount": 8,
+      "maintenanceStatus": "已核验稳定版",
+      "verificationStatus": "verified_official_release",
+      "checkDetail": "GitHub Releases API (200)",
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "clientId": "clash-mi",
+      "name": "Clash Mi",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Android",
+        "iOS",
+        "Linux"
+      ],
+      "sourceUrl": "https://github.com/KaringX/clashmi",
+      "releaseUrl": "https://github.com/KaringX/clashmi/releases/tag/v1.0.34.2003",
+      "releaseVersion": "v1.0.34.2003",
+      "releaseDate": "2026-12-07",
+      "assetCount": 8,
+      "maintenanceStatus": "已核验稳定版",
+      "verificationStatus": "verified_official_release",
+      "checkDetail": "GitHub Releases API (200)",
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "clientId": "clash-party",
+      "name": "Mihomo Party",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "sourceUrl": "https://github.com/mihomo-party-org/clash-party",
+      "releaseUrl": "https://github.com/mihomo-party-org/clash-party/releases/tag/v2.0.5",
+      "releaseVersion": "v2.0.5",
+      "releaseDate": "2026-11-20",
+      "assetCount": 8,
+      "maintenanceStatus": "已核验稳定版",
+      "verificationStatus": "verified_official_release",
+      "checkDetail": "GitHub Releases API (200)",
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "clientId": "v2rayng",
+      "name": "v2rayNG",
+      "platforms": [
+        "Android"
+      ],
+      "sourceUrl": "https://github.com/2dust/v2rayNG",
+      "releaseUrl": "https://github.com/2dust/v2rayNG/releases/tag/2.3.15",
+      "releaseVersion": "2.3.15",
+      "releaseDate": "2026-11-01",
+      "assetCount": 8,
+      "maintenanceStatus": "已核验稳定版",
+      "verificationStatus": "verified_official_release",
+      "checkDetail": "GitHub Releases API (200)",
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "clientId": "clash-meta-for-android",
+      "name": "Clash Meta for Android",
+      "platforms": [
+        "Android"
+      ],
+      "sourceUrl": "https://github.com/MetaCubeX/ClashMetaForAndroid",
+      "releaseUrl": "https://github.com/MetaCubeX/ClashMetaForAndroid/releases/tag/v2.11.38",
+      "releaseVersion": "v2.11.38",
+      "releaseDate": "2026-12-12",
+      "assetCount": 6,
+      "maintenanceStatus": "已核验稳定版",
+      "verificationStatus": "verified_official_release",
+      "checkDetail": "GitHub Releases API (200)",
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "clientId": "nekobox-android",
+      "name": "NekoBox for Android",
+      "platforms": [
+        "Android"
+      ],
+      "sourceUrl": "https://github.com/MatsuriDayo/NekoBoxForAndroid",
+      "releaseUrl": "https://github.com/MatsuriDayo/NekoBoxForAndroid/releases/tag/1.4.2",
+      "releaseVersion": "1.4.2",
+      "releaseDate": "2026-02-09",
+      "assetCount": 4,
+      "maintenanceStatus": "已核验稳定版",
+      "verificationStatus": "verified_official_release",
+      "checkDetail": "GitHub Releases API (200)",
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "clientId": "sing-box-android",
+      "name": "SFA",
+      "platforms": [
+        "Android"
+      ],
+      "sourceUrl": "https://sing-box.sagernet.org/clients/",
+      "releaseUrl": "https://sing-box.sagernet.org/clients/",
+      "releaseVersion": null,
+      "releaseDate": null,
+      "assetCount": 0,
+      "maintenanceStatus": "官网入口可访问",
+      "verificationStatus": "official_page_reachable",
+      "checkDetail": "HTTP 200",
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "clientId": "shadowrocket",
+      "name": "Shadowrocket",
+      "platforms": [
+        "iOS"
+      ],
+      "sourceUrl": "https://apps.apple.com/us/app/shadowrocket/id932747118",
+      "releaseUrl": "https://apps.apple.com/us/app/shadowrocket/id932747118",
+      "releaseVersion": null,
+      "releaseDate": null,
+      "assetCount": 0,
+      "maintenanceStatus": "官方商店页可访问（版本随商店地区更新）",
+      "verificationStatus": "official_page_reachable",
+      "checkDetail": "HTTP 200",
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "clientId": "stash",
+      "name": "Stash",
+      "platforms": [
+        "iOS"
+      ],
+      "sourceUrl": "https://apps.apple.com/us/app/stash-rule-based-proxy/id1596063349",
+      "releaseUrl": "https://apps.apple.com/us/app/stash-rule-based-proxy/id1596063349",
+      "releaseVersion": null,
+      "releaseDate": null,
+      "assetCount": 0,
+      "maintenanceStatus": "官方商店页可访问（版本随商店地区更新）",
+      "verificationStatus": "official_page_reachable",
+      "checkDetail": "HTTP 200",
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "clientId": "quantumult-x",
+      "name": "Quantumult X",
+      "platforms": [
+        "iOS"
+      ],
+      "sourceUrl": "https://apps.apple.com/us/app/quantumult-x/id1443988620",
+      "releaseUrl": "https://apps.apple.com/us/app/quantumult-x/id1443988620",
+      "releaseVersion": null,
+      "releaseDate": null,
+      "assetCount": 0,
+      "maintenanceStatus": "官方商店页可访问（版本随商店地区更新）",
+      "verificationStatus": "official_page_reachable",
+      "checkDetail": "HTTP 200",
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "clientId": "surge-ios",
+      "name": "Surge 5",
+      "platforms": [
+        "iOS"
+      ],
+      "sourceUrl": "https://apps.apple.com/us/app/surge-5/id1442620678",
+      "releaseUrl": "https://apps.apple.com/us/app/surge-5/id1442620678",
+      "releaseVersion": null,
+      "releaseDate": null,
+      "assetCount": 0,
+      "maintenanceStatus": "官方商店页可访问（版本随商店地区更新）",
+      "verificationStatus": "official_page_reachable",
+      "checkDetail": "HTTP 200",
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "clientId": "sing-box-ios",
+      "name": "SFI",
+      "platforms": [
+        "iOS"
+      ],
+      "sourceUrl": "https://sing-box.sagernet.org/clients/apple/",
+      "releaseUrl": "https://sing-box.sagernet.org/clients/apple/",
+      "releaseVersion": null,
+      "releaseDate": null,
+      "assetCount": 0,
+      "maintenanceStatus": "官网入口可访问",
+      "verificationStatus": "official_page_reachable",
+      "checkDetail": "HTTP 200",
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "clientId": "streisand",
+      "name": "Streisand",
+      "platforms": [
+        "iOS"
+      ],
+      "sourceUrl": "https://apps.apple.com/us/app/streisand/id6450534064",
+      "releaseUrl": "https://apps.apple.com/us/app/streisand/id6450534064",
+      "releaseVersion": null,
+      "releaseDate": null,
+      "assetCount": 0,
+      "maintenanceStatus": "官方商店页可访问（版本随商店地区更新）",
+      "verificationStatus": "official_page_reachable",
+      "checkDetail": "HTTP 200",
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "clientId": "potatso",
+      "name": "Potatso",
+      "platforms": [
+        "iOS"
+      ],
+      "sourceUrl": "https://apps.apple.com/us/app/potatso/id1239860606",
+      "releaseUrl": "https://apps.apple.com/us/app/potatso/id1239860606",
+      "releaseVersion": null,
+      "releaseDate": null,
+      "assetCount": 0,
+      "maintenanceStatus": "官方商店页可访问（版本随商店地区更新）",
+      "verificationStatus": "official_page_reachable",
+      "checkDetail": "HTTP 200",
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "clientId": "oneclick",
+      "name": "OneClick",
+      "platforms": [
+        "iOS"
+      ],
+      "sourceUrl": "https://apps.apple.com/us/app/oneclick-safe-easy-fast/id1545555197",
+      "releaseUrl": "https://apps.apple.com/us/app/oneclick-safe-easy-fast/id1545555197",
+      "releaseVersion": null,
+      "releaseDate": null,
+      "assetCount": 0,
+      "maintenanceStatus": "官方商店页可访问（版本随商店地区更新）",
+      "verificationStatus": "official_page_reachable",
+      "checkDetail": "HTTP 200",
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "clientId": "surge-mac",
+      "name": "Surge Mac",
+      "platforms": [
+        "macOS"
+      ],
+      "sourceUrl": "https://nssurge.com/support/mac/release-notes/",
+      "releaseUrl": "https://nssurge.com/support/mac/release-notes/",
+      "releaseVersion": null,
+      "releaseDate": null,
+      "assetCount": 0,
+      "maintenanceStatus": "官网入口可访问",
+      "verificationStatus": "official_page_reachable",
+      "checkDetail": "HTTP 200",
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "clientId": "sing-box-macos",
+      "name": "SFM",
+      "platforms": [
+        "macOS"
+      ],
+      "sourceUrl": "https://sing-box.sagernet.org/clients/apple/",
+      "releaseUrl": "https://sing-box.sagernet.org/clients/apple/",
+      "releaseVersion": null,
+      "releaseDate": null,
+      "assetCount": 0,
+      "maintenanceStatus": "官网入口可访问",
+      "verificationStatus": "official_page_reachable",
+      "checkDetail": "HTTP 200",
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "clientId": "v2raya",
+      "name": "v2rayA",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "sourceUrl": "https://github.com/v2rayA/v2rayA",
+      "releaseUrl": "https://github.com/v2rayA/v2rayA/releases/tag/v2.5.17",
+      "releaseVersion": "v2.5.17",
+      "releaseDate": "2026-12-03",
+      "assetCount": 8,
+      "maintenanceStatus": "已核验稳定版",
+      "verificationStatus": "verified_official_release",
+      "checkDetail": "GitHub Releases API (200)",
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "clientId": "sing-box-desktop",
+      "name": "sing-box for Desktop",
+      "platforms": [
+        "Windows",
+        "Linux"
+      ],
+      "sourceUrl": "https://sing-box.sagernet.org/clients/",
+      "releaseUrl": "https://sing-box.sagernet.org/clients/",
+      "releaseVersion": null,
+      "releaseDate": null,
+      "assetCount": 0,
+      "maintenanceStatus": "官网入口可访问",
+      "verificationStatus": "official_page_reachable",
+      "checkDetail": "HTTP 200",
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "clientId": "openclash",
+      "name": "OpenClash",
+      "platforms": [
+        "OpenWrt"
+      ],
+      "sourceUrl": "https://github.com/vernesong/OpenClash",
+      "releaseUrl": "https://github.com/vernesong/OpenClash/releases/tag/v0.48.002",
+      "releaseVersion": "v0.48.002",
+      "releaseDate": "2026-10-12",
+      "assetCount": 2,
+      "maintenanceStatus": "已核验稳定版",
+      "verificationStatus": "verified_official_release",
+      "checkDetail": "GitHub Releases API (200)",
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "clientId": "passwall2",
+      "name": "PassWall2",
+      "platforms": [
+        "OpenWrt"
+      ],
+      "sourceUrl": "https://github.com/Openwrt-Passwall/openwrt-passwall2",
+      "releaseUrl": "https://github.com/Openwrt-Passwall/openwrt-passwall2/releases/tag/26.12.1-1",
+      "releaseVersion": "26.12.1-1",
+      "releaseDate": "2026-12-01",
+      "assetCount": 8,
+      "maintenanceStatus": "已核验稳定版",
+      "verificationStatus": "verified_official_release",
+      "checkDetail": "GitHub Releases API (200)",
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "clientId": "nikki",
+      "name": "Nikki",
+      "platforms": [
+        "OpenWrt"
+      ],
+      "sourceUrl": "https://github.com/nikkinikki-org/OpenWrt-nikki",
+      "releaseUrl": "https://github.com/nikkinikki-org/OpenWrt-nikki/releases/tag/v1.27.0",
+      "releaseVersion": "v1.27.0",
+      "releaseDate": "2026-12-12",
+      "assetCount": 8,
+      "maintenanceStatus": "已核验稳定版",
+      "verificationStatus": "verified_official_release",
+      "checkDetail": "GitHub Releases API (200)",
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "clientId": "homeproxy",
+      "name": "HomeProxy",
+      "platforms": [
+        "OpenWrt"
+      ],
+      "sourceUrl": "https://github.com/immortalwrt/homeproxy",
+      "releaseUrl": "https://github.com/immortalwrt/homeproxy",
+      "releaseVersion": null,
+      "releaseDate": null,
+      "assetCount": 0,
+      "maintenanceStatus": "以官方仓库发行页为准",
+      "verificationStatus": "official_repo_reachable",
+      "checkDetail": "GitHub Repo API (200), archived=false",
+      "checkedAt": "2026-12-14"
+    }
+  ]
+}

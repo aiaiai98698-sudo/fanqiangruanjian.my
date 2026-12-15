@@ -1,0 +1,98 @@
+[
+  {
+    "id": "iepl",
+    "term": "IEPL 专线",
+    "category": "传输线路",
+    "summary": "International Ethernet Private Line（国际以太网专线），通过运营商点对点二层链路跨区传输，通常不经过公网国际出口拥堵点。需注意：仅品牌声明宣称使用 IEPL 时应标注“品牌资料记载”，实际路由需独立探测验证。"
+  },
+  {
+    "id": "iplc",
+    "term": "IPLC 专线",
+    "category": "传输线路",
+    "summary": "International Private Leased Circuit（国际私用出租电路），端到端私有专线带宽成本高于普通公网中转。不同套餐是否全节点接入 IPLC 需以服务商具体条款为准。"
+  },
+  {
+    "id": "bgp",
+    "term": "BGP 多线中转",
+    "category": "传输线路",
+    "summary": "通过 Border Gateway Protocol 接入多家运营商网络的国内入口服务器，再经跨境链路转发至落地节点，兼顾不同省份/运营商接入兼容性。"
+  },
+  {
+    "id": "vless",
+    "term": "VLESS 协议",
+    "category": "代理协议",
+    "summary": "Xray-core 生态主导的轻量级无状态传输协议，本身不自带重度加密，通常配合 TLS 或 Reality 保障传输层安全与握手性能。"
+  },
+  {
+    "id": "vmess",
+    "term": "VMess 协议",
+    "category": "代理协议",
+    "summary": "V2Ray 早期核心加密传输协议，强依赖客户端与服务端系统时间同步（通常允许误差在 90 秒内）。"
+  },
+  {
+    "id": "trojan",
+    "term": "Trojan 协议",
+    "category": "代理协议",
+    "summary": "将代理流量伪装为标准 HTTPS (TLS) 通信特征的协议，广泛兼容 Clash、Shadowrocket 等各类主流客户端。"
+  },
+  {
+    "id": "shadowsocks",
+    "term": "Shadowsocks (SS)",
+    "category": "代理协议",
+    "summary": "经典的轻量级加密 SOCKS5 代理协议（现代常用 AEAD 2022 加密套件），性能开销极低，在路由器及移动端普及度最高。"
+  },
+  {
+    "id": "hysteria2",
+    "term": "Hysteria 2",
+    "category": "代理协议",
+    "summary": "基于 QUIC/UDP 拥塞控制的新一代传输协议，在高丢包或跨洋弱网环境下有吞吐优势，但部分企业或校园网会对 UDP 进行限速或阻断。"
+  },
+  {
+    "id": "mihomo",
+    "term": "Mihomo 内核",
+    "category": "网络内核",
+    "summary": "原 Clash.Meta 开源分支演化而来的现代多协议代理内核，支持 VLESS、Hysteria 2、TUIC 与丰富 Clash YAML 分流规则。"
+  },
+  {
+    "id": "sing-box",
+    "term": "sing-box 内核",
+    "category": "网络内核",
+    "summary": "使用 Go 语言编写的通用代理平台内核，采用统一 JSON 配置结构，跨桌面、移动端与 OpenWrt 统一调度能力突出。"
+  },
+  {
+    "id": "xray",
+    "term": "Xray-core 内核",
+    "category": "网络内核",
+    "summary": "由 v2fly 演化出的高性能代理内核，引入了 VLESS、XTLS Vision 与 Reality 等机制。"
+  },
+  {
+    "id": "tun",
+    "term": "TUN 虚拟网卡模式",
+    "category": "系统接管",
+    "summary": "在操作系统内核网络层创建虚拟网卡拦截三层 IP 流量，可接管命令行、游戏及不遵守系统代理设置的桌面应用；需管理员/VPN权限。"
+  },
+  {
+    "id": "system-proxy",
+    "term": "系统代理模式",
+    "category": "系统接管",
+    "summary": "修改操作系统的 HTTP/HTTPS/SOCKS 代理地址，浏览器与常规应用生效，无需管理员权限，但部分终端或游戏客户端会绕过。"
+  },
+  {
+    "id": "dns-leak",
+    "term": "DNS 分流与 Fake-IP",
+    "category": "解析机制",
+    "summary": "代理客户端通过 Fake-IP 或 Redir-Host 决定域名在本地还是远端解析，防止 DNS 污染与本地路由误判。"
+  },
+  {
+    "id": "ip-types",
+    "term": "原生IP / 独享IP / 住宅IP / 机房IP",
+    "category": "落地属性",
+    "summary": "机房 IP（Datacenter）常见于云厂商；原生 IP 指注册地与广播地一致；住宅 IP（ISP/Residential）属宽带运营商 ASN，部分 AI 或流媒体风控对此更宽容，但成本显著更高。"
+  },
+  {
+    "id": "multiplier",
+    "term": "流量倍率",
+    "category": "计费计量",
+    "summary": "节点消耗计费流量的乘数（如 1x 代表实际消耗 1GB 扣除 1GB 套餐额度；0.5x 为半价流量，2x 则双倍扣费）。"
+  }
+]

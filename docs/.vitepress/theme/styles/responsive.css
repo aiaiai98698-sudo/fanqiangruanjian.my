@@ -1,0 +1,55 @@
+/* Responsive Rules across 320px .. 1920px */
+@media (max-width: 1080px) {
+  .ss-nav-desktop {
+    display: none;
+  }
+  .ss-mobile-menu-btn {
+    display: inline-flex;
+  }
+  .ss-grid-6 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .ss-grid-4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .ss-footer-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 760px) {
+  .ss-grid-2,
+  .ss-grid-3,
+  .ss-grid-4 {
+    grid-template-columns: 1fr;
+  }
+  .ss-grid-6 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .ss-footer-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  .ss-search-kbd {
+    display: none;
+  }
+  .ss-mobile-full {
+    width: 100%;
+  }
+  .ss-dark-report {
+    padding: 16px;
+  }
+}
+
+@media (max-width: 360px) {
+  .ss-header-inner {
+    padding: 0 12px;
+  }
+  .ss-container {
+    padding: 0 14px;
+  }
+  .ss-grid-6 {
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+}

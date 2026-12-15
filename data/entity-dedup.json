@@ -1,0 +1,115 @@
+{
+  "rules": [
+    "ChatGPT、Claude、Gemini、DeepSeek、Kimi、豆包、Midjourney、Runway、ElevenLabs、Suno、Udio 等跨库重复工具复用统一主实体 ID。",
+    "严格区分产品平台、底层模型与地区版本：即梦AI ≠ Seedance 模型；Google Flow ≠ Veo 模型；剪映 ≠ CapCut 国际版；Runway 平台 ≠ 其接入的全部第三方模型。"
+  ],
+  "boundaries": [
+    {
+      "left": "即梦AI",
+      "right": "Seedance",
+      "reason": "即梦是创作应用与工作台，Seedance 是字节跳动视频生成模型，独立建档不混同。"
+    },
+    {
+      "left": "Google Flow",
+      "right": "Veo",
+      "reason": "Flow 是 AI 视频工作流应用，Veo 是底层视频模型，账户与调用条件各自核对。"
+    },
+    {
+      "left": "剪映",
+      "right": "CapCut",
+      "reason": "面向不同市场运营，会员计费、素材版权与商用许可条款相互独立。"
+    },
+    {
+      "left": "Clash / Mihomo",
+      "right": "Clash Verge Rev",
+      "reason": "Mihomo 是底层网络内核，Clash Verge Rev 是加载该内核的图形桌面软件。"
+    }
+  ],
+  "mappings": [
+    {
+      "shortDramaId": "sd-chatgpt",
+      "primaryEntityId": "ai-chatgpt",
+      "name": "ChatGPT"
+    },
+    {
+      "shortDramaId": "sd-claude",
+      "primaryEntityId": "ai-claude",
+      "name": "Claude"
+    },
+    {
+      "shortDramaId": "sd-gemini",
+      "primaryEntityId": "ai-gemini",
+      "name": "Gemini"
+    },
+    {
+      "shortDramaId": "sd-deepseek",
+      "primaryEntityId": "ai-deepseek",
+      "name": "DeepSeek"
+    },
+    {
+      "shortDramaId": "sd-kimi",
+      "primaryEntityId": "ai-kimi",
+      "name": "Kimi"
+    },
+    {
+      "shortDramaId": "sd-doubao",
+      "primaryEntityId": "ai-doubao",
+      "name": "豆包"
+    },
+    {
+      "shortDramaId": "sd-midjourney",
+      "primaryEntityId": "ai-midjourney",
+      "name": "Midjourney"
+    },
+    {
+      "shortDramaId": "sd-chatgpt-image",
+      "primaryEntityId": "ai-chatgpt",
+      "name": "ChatGPT Image"
+    },
+    {
+      "shortDramaId": "sd-canva",
+      "primaryEntityId": "ai-canva-ai",
+      "name": "Canva"
+    },
+    {
+      "shortDramaId": "sd-flux",
+      "primaryEntityId": "ai-flux",
+      "name": "FLUX"
+    },
+    {
+      "shortDramaId": "sd-kling",
+      "primaryEntityId": "ai-kling-ai",
+      "name": "可灵AI Kling"
+    },
+    {
+      "shortDramaId": "sd-runway",
+      "primaryEntityId": "ai-runway",
+      "name": "Runway"
+    },
+    {
+      "shortDramaId": "sd-google-flow",
+      "primaryEntityId": "ai-google-flow",
+      "name": "Google Flow / Veo"
+    },
+    {
+      "shortDramaId": "sd-jimeng",
+      "primaryEntityId": "ai-jimeng",
+      "name": "即梦AI 短剧工作室"
+    },
+    {
+      "shortDramaId": "sd-elevenlabs",
+      "primaryEntityId": "ai-elevenlabs",
+      "name": "ElevenLabs"
+    },
+    {
+      "shortDramaId": "sd-suno",
+      "primaryEntityId": "ai-suno",
+      "name": "Suno"
+    },
+    {
+      "shortDramaId": "sd-udio",
+      "primaryEntityId": "ai-udio",
+      "name": "Udio"
+    }
+  ]
+}
